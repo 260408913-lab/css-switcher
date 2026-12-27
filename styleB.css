@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  font-size: 40px;
+}
+
+.container {
+  padding: 10px;
+  white-space: nowrap;
+}
+
+.box {
+  display: inline-block;
+  width: 150px;
+  height: 100px;
+  padding: 10px;
+  margin-right: 10px;
+  background-color: #eeeff2;
+  border-left: 10px dotted #D0D0FF;
+  vertical-align: top;
+}
+
+.box:nth-child(5) {
+  margin-right: 0;
+}
+
+.box:last-child {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  margin-right: 0;
+}
+
+.box:hover {
+  cursor: pointer;
+  background-color: yellow;
+  color: goldenrod;
+}
